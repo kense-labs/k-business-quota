@@ -1,6 +1,6 @@
 # k-business-quota
 
-K1892 · 套餐额度规则 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1892 · 套餐额度规则 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 套餐额度校验与软告警判定，检查 used + request <= limit 并计算剩余额度与 80% 预警标志，拒绝负额度参数。
 
@@ -11,7 +11,7 @@ K1892 · 套餐额度规则 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import business_quota;`：
 
 ```sh
-k add kense-labs/k-business-quota --version "^0.1.0"
+k add kense-labs/k-business-quota --version "^0.1.1"
 k lock
 k audit
 ```
