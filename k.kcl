@@ -1,6 +1,6 @@
 package {
     name = "business_quota"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1892 K 套餐额度规则 (行业与生态 / 业务基础)"
