@@ -1,0 +1,8 @@
+{
+  "scope": "套餐额度校验与软告警判定，检查 used + request <= limit 并计算剩余额度与 80% 预警标志，拒绝负额度参数。",
+  "domain": "额度上限、已用与请求增量组合共 16 组套餐额度验证。",
+  "mutant": [
+    "    let allowed = used + req <= limit;",
+    "    let allowed = used + req < limit;"
+  ]
+}
