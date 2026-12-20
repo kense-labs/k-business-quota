@@ -1,4 +1,4 @@
-namespace core;
+namespace business_quota_core;
 
 import std;
 

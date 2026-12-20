@@ -1,7 +1,7 @@
 namespace business_quota;
 
 import std;
-import .internal.core;
+import .internal.business_quota_core;
 
 struct QuotaDecision {
     ok:        bool = false,
@@ -23,5 +23,5 @@ fn check_quota(limit: i64, used: i64, req: i64) -> QuotaDecision {
     let allowed = used + req <= limit;
     let after = if allowed { used + req } else { used };
     let rem = if limit > after { limit - after } else { 0 };
-    return QuotaDecision { ok: true, rc: 0, allowed: allowed, remaining: rem, soft_warn: core::is_soft_warn(after, limit) };
+    return QuotaDecision { ok: true, rc: 0, allowed: allowed, remaining: rem, soft_warn: business_quota_core::is_soft_warn(after, limit) };
 }
