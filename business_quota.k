@@ -11,12 +11,12 @@ struct QuotaDecision {
     soft_warn: bool = false,
 }
 
-fn quota_diagnostic(rc: i64) -> const u8[:] {
+inline fn quota_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid_quota_parameters";
 }
 
-fn check_quota(limit: i64, used: i64, req: i64) -> QuotaDecision {
+inline fn check_quota(limit: i64, used: i64, req: i64) -> QuotaDecision {
     if limit <= 0 || used < 0 || req < 0 {
         return QuotaDecision { ok: false, rc: 1, .. };
     }
